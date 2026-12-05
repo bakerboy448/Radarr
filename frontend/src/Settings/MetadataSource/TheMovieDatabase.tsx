@@ -11,14 +11,12 @@ function TheMovieDatabase() {
     <div className={styles.container}>
       <img className={styles.image} src={logoImage} />
 
-      <div className={styles.info}>
-        <div className={styles.title}>TheMovieDB</div>
-        <InlineMarkdown
-          data={translate('MovieInformationIsProvidedByTMDB', {
-            url: 'https://www.themoviedb.org/subscribe',
-          })}
-        />
-      </div>
+      <div className={styles.title}>TheMovieDB</div>
+      <InlineMarkdown
+        data={translate('MovieInformationIsProvidedByTMDB', {
+          url: 'https://www.themoviedb.org/subscribe',
+        })}
+      />
     </div>
   );
 }
