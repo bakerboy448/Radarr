@@ -193,7 +193,6 @@
     "DeleteDownloadClient": "ダウンロードクライアントを削除する",
     "DeleteMovieFolder": "ムービーフォルダを削除する",
     "DockerUpdater": "Dockerコンテナを更新して、更新を受信します",
-    "DownloadClientStatusCheckAllClientMessage": "障害のため、すべてのダウンロードクライアントを利用できません",
     "EditGroups": "グループの編集",
     "ExcludeMovie": "映画を除外する",
     "ExcludeTitle": "{0}を除外しますか？これにより、{appName}がリスト同期を介して自動的に追加されるのを防ぎます。",
@@ -490,7 +489,6 @@
     "DownloadClientCheckNoneAvailableMessage": "ダウンロードクライアントは利用できません",
     "DownloadClients": "クライアントのダウンロード",
     "DownloadClientSettings": "クライアント設定のダウンロード",
-    "DownloadClientStatusCheckSingleClientMessage": "失敗のためにダウンロードできないクライアント：{downloadClientNames}",
     "Downloaded": "ダウンロード済み",
     "DownloadedButNotMonitored": "ダウンロード済み（監視なし）",
     "DownloadFailed": "ダウンロードに失敗しました",
@@ -1157,5 +1155,11 @@
     "MovieCollectionFolderMultipleMissingRootsHealthCheckMessage": "複数のルートフォルダがありません：{0}",
     "ReleasePush": "リリース日",
     "CinemaRelease": "シネマのリリース日を表示",
-    "UseSsl": "SSLを使用する"
+    "UseSsl": "SSLを使用する",
+    "MovieMatchType": "マスムービー検索",
+    "CountIndexersSelected": "{0}選択された映画",
+    "EditSelectedImportLists": "選択したムービーファイルを削除する",
+    "AutoTaggingRequiredHelpText": "カスタム形式を適用するには、この{0}条件が一致する必要があります。それ以外の場合は、単一の{1}一致で十分です。",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "複数のルートフォルダがありません：{0}",
+    "SslKeyPath": "SSL証明書パス"
 }

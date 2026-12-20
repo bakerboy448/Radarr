@@ -380,7 +380,6 @@
     "ImportListStatusCheckAllClientMessage": "Tất cả danh sách không có sẵn do lỗi",
     "ChooseAnotherFolder": "Chọn một thư mục khác",
     "Connections": "Kết nối",
-    "DownloadClientStatusCheckAllClientMessage": "Tất cả các ứng dụng khách tải xuống không khả dụng do lỗi",
     "EditGroups": "Chỉnh sửa nhóm",
     "CreateEmptyMovieFoldersHelpText": "Tạo thư mục phim bị thiếu trong quá trình quét đĩa",
     "DeletedMovieDescription": "Phim đã bị xóa khỏi TMDb",
@@ -694,7 +693,6 @@
     "DownloadClientCheckUnableToCommunicateMessage": "Không thể giao tiếp với {downloadClientName}.",
     "DownloadClients": "Tải xuống ứng dụng khách",
     "DownloadClientsSettingsSummary": "Tải xuống ứng dụng khách, xử lý tải xuống và ánh xạ đường dẫn từ xa",
-    "DownloadClientStatusCheckSingleClientMessage": "Ứng dụng khách tải xuống không khả dụng do lỗi: {downloadClientNames}",
     "Downloaded": "Đã tải xuống",
     "DownloadedAndMonitored": "Đã tải xuống (Theo dõi)",
     "DownloadedButNotMonitored": "Đã tải xuống (Không được giám sát)",
@@ -1197,5 +1195,12 @@
     "ReleasePush": "Ngày phát hành",
     "CinemaRelease": "Ngày phát hành rạp chiếu phim",
     "AddANewPath": "Thên đường dẫn mới",
-    "Any": "bất kỳ"
+    "Any": "bất kỳ",
+    "MovieMatchType": "Tìm kiếm phim hàng loạt",
+    "CountIndexersSelected": "{0} Phim đã chọn",
+    "EditSelectedImportLists": "Xóa các tệp phim đã chọn",
+    "AutoTaggingRequiredHelpText": "Điều kiện {0} này phải phù hợp để áp dụng định dạng tùy chỉnh. Nếu không, một kết hợp {1} duy nhất là đủ.",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "Nhiều thư mục gốc bị thiếu: {0}",
+    "ImportListsSimklSettingsUserListTypeWatching": "Đang chờ",
+    "SslKeyPath": "Đường dẫn cảnh báo SSL"
 }
